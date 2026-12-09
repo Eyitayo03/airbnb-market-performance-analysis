@@ -1,7 +1,3 @@
-# airbnb-market-performance-analysis
-End-to-end SQL Server ETL &amp; Power BI analytics across 279K Airbnb listings and 5.37M guest reviews.
-
-
 # Global Airbnb Market Performance & Review Analytics
 
 End-to-end data engineering and business intelligence project built with **SQL Server** and **Power BI**, featuring data validation, Star Schema modeling, local-currency pricing analysis, and multi-year review reporting across **279,712 listings** and **5.37M+ reviews**.
