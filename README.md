@@ -93,6 +93,7 @@ The table below summarizes core dataset validation and market performance benchm
 
 ---
 
+## Repository Structure & Setup
 ```text
 Timilehin_Airbnb_Market_Analysis/
 │
