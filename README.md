@@ -108,4 +108,4 @@ Timilehin_Airbnb_Market_Analysis/
 1. Create `Airbnb_Analytics` in SQL Server and import raw CSVs into `[dbo].[raw.newListings]` and `[dbo].[raw.newReviews]`.
 2. Run `01_SQL_Scripts/01_Validation.sql` followed by `01_SQL_Scripts/02_Transformations.sql`.
 3. Open `Airbnb_Market_Analysis.pbix` in Power BI Desktop and click **Refresh**.
-** Disabled background *Auto date/time* tables and pre-aggregated monthly reviews in SQL to ensure smooth interactive filtering.
+ Disabled background *Auto date/time* tables and pre-aggregated monthly reviews in SQL to ensure smooth interactive filtering.
