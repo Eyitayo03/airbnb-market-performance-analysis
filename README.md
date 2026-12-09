@@ -119,7 +119,7 @@ Timilehin_Airbnb_Market_Analysis/
 
 ---
 
-## 3. Setup & Reproduction Instructions
+## Setup & Reproduction Instructions
 To reproduce the entire database pipeline and Power BI report from scratch:
 
 1. **Extract Raw Files:** Unzip the source data archive containing `Listings.csv` and `Reviews.csv` into a local directory (raw CSVs are excluded from this submission archive to keep file size lightweight).
@@ -134,7 +134,7 @@ To reproduce the entire database pipeline and Power BI report from scratch:
 
 ---
 
-## 4. Methodology & Data Engineering Decisions
+## Methodology & Data Engineering Decisions
 * **Preservation of Raw Sources:** Original staging tables (`raw.Listings` with 279,712 rows; `raw.Reviews` with 1,048,575 rows) and updated staging tables (`raw.newListings` with 279,712 rows; `raw.newReviews` with 5,373,143 rows) were preserved untouched.
 * **Primary Key Validation (`listing_id`):** Confirmed **279,712** total rows, **279,712** non-null values, **279,712** unique IDs, and **0 duplicates**.
 * **Duplicate Review Investigation (`review_id`):** Identified **160 repeated `review_id` values** across 5,373,143 records. Composite inspection across `(review_id, listing_id, date, reviewer_id)` proved these were distinct guest review events across separate city/batch exports rather than identical row duplicates. Composite `SELECT DISTINCT` preserved **100% of the 5,373,143 genuine reviews**.
