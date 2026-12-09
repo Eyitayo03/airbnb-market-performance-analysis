@@ -31,28 +31,34 @@ The objective of this project is to build a scalable, currency-accurate analytic
 ### 1. Airbnb Market Overview
 Examines global supply distribution across **279,712 active listings** and **10 cities**, highlighting market dominance in Paris (~64.7K) and New York (~37.0K), whole-property share (65% Entire home/apt), and Top 10 property types.
 
-*(Drag and drop `Page1_Airbnb_Market_Overview.png` right here in the GitHub editor)*
+<img width="3075" height="1763" alt="Africalab_Airbnb_SQL pbix_images-extracted-0001" src="https://github.com/user-attachments/assets/c073197c-ff30-41c3-a819-044b4c80057f" />
+
 
 ---
 
 ### 2. Pricing and Property Analysis
 Evaluates nightly price distributions segmented strictly within single `local_currency` slices (`EUR €`, `USD $`, `HKD $`, `THB ฿`, `TRY ₺`, etc.) across room types and guest accommodation capacities.
 
-*(Drag and drop `Page2_Pricing_and_Property_Analysis.png` right here in the GitHub editor)*
+<img width="3075" height="1763" alt="Africalab_Airbnb_SQL pbix_images-extracted-0002" src="https://github.com/user-attachments/assets/a2587b93-4535-46f4-a4c0-c4b696556375" />
+
 
 ---
 
 ### 3. Host Performance Analysis
 Analyzes host portfolio concentration, response rates (**86.6%**), acceptance rates (**82.7%**), sub-one-hour response tiers (~151K listings), and the Superhost satisfaction advantage (**~97.0** vs. **~92.2** rating).
 
-*(Drag and drop `Page3_Host_Performance_Analysis.png` right here in the GitHub editor)*
+<img width="3075" height="1763" alt="Africalab_Airbnb_SQL pbix_images-extracted-0003" src="https://github.com/user-attachments/assets/bbfd7da8-72f2-40d8-b9ce-bfbece0be70e" />
+
+
 
 ---
 
 ### 4. Review Activity and Listing Scores
 Tracks **5,373,143 validated guest reviews** from 2010–2020, highlighting exponential pre-2020 growth, summer seasonal peaks, early-2020 COVID-19 travel contraction, and top-rated high-volume listings.
 
-*(Drag and drop `Page4_Review_Activity_and_Listing_Scores.png` right here in the GitHub editor)*
+<img width="3075" height="1763" alt="Africalab_Airbnb_SQL pbix_images-extracted-0004" src="https://github.com/user-attachments/assets/1edd474b-3c38-4f7f-9bb9-e477c01333dc" />
+
+
 
 ---
 
